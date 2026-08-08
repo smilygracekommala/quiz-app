@@ -12,6 +12,7 @@ let availableQuestions = []
 
 let questions = [
     {
+        
         question: 'What was the name of the Pygmy Puff Ginny bought from Weasleys’ Wizard Wheezes?',
         choice1: 'Hugo',
         choice2: 'Barry',
